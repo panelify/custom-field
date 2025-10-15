@@ -1,0 +1,39 @@
+{
+    "name": "panelify/custom-field",
+    "description": "Laravel Blade admin module for managing custom fields, views, built on jobmetric/laravel-custom-field for seamless Panelio integration.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Majid Mohammadian",
+            "email": "majeedmohammadian@gmail.com",
+            "homepage": "https://www.linkedin.com/in/majidmohammadian/",
+            "role": "Full Stack Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "laravel/framework": ">=9.19",
+        "jobmetric/laravel-package-core": "^1.31.1",
+        "jobmetric/laravel-custom-field": "^1.11",
+        "jobmetric/domi": "^1.14"
+    },
+    "autoload": {
+        "psr-4": {
+            "Panelify\\CustomField\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Panelify\\CustomField\\PanelifyCustomFieldServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "support": {
+        "issues": "https://github.com/panelify/custom-field/issues",
+        "forum": "https://twitter.com/jobmetric",
+        "source": "https://github.com/panelify/custom-field"
+    }
+}
