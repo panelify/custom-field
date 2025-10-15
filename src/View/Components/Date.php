@@ -1,6 +1,6 @@
 <?php
 
-namespace JobMetric\CustomField\View\Components;
+namespace Panelify\CustomField\View\Components;
 
 use Closure;
 use Illuminate\Contracts\View\View;
@@ -51,6 +51,6 @@ class Date extends Component
             DomiPlugins('datepicker.jalali');
         }
 
-        return view('custom-field::components.date_field');
+        return view('panelify-custom-field::components.date_field');
     }
 }

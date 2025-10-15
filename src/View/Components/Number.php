@@ -1,6 +1,6 @@
 <?php
 
-namespace JobMetric\CustomField\View\Components;
+namespace Panelify\CustomField\View\Components;
 
 use Closure;
 use Illuminate\Contracts\View\View;
@@ -33,6 +33,6 @@ class Number extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('custom-field::components.number_field');
+        return view('panelify-custom-field::components.number_field');
     }
 }

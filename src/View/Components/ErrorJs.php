@@ -1,6 +1,6 @@
 <?php
 
-namespace JobMetric\CustomField\View\Components;
+namespace Panelify\CustomField\View\Components;
 
 use Closure;
 use Illuminate\Contracts\View\View;
@@ -25,6 +25,6 @@ class ErrorJs extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('custom-field::components.error_js');
+        return view('panelify-custom-field::components.error_js');
     }
 }
